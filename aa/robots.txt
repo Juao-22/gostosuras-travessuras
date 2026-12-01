@@ -3,4 +3,4 @@
 User-agent: *
 Allow: /
 # Indica o endereço do mapa do site para facilitar a indexação das páginas
-Sitemap: https://juao-22.github.io/gostosuras-travessuras/aa/sitemap.xml
+Sitemap: https://gostosuras-travessuras.netlify.app/sitemap.xml
