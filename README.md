@@ -22,7 +22,7 @@ Portal informativo desenvolvido no Curso Técnico em Desenvolvimento de Sistemas
 | Papel na Squad | Integrante Responsável | Missão Técnica nesta Sprint |
 | :--- | :--- | :--- |
 | **Desenvolvimento** | *[João Gabriel]* | Limpeza do HTML5/CSS3, semântica das tags e organização de pastas/arquivos. |
-| **UX/UI Design** | *[João Gabriel]* | Hierarquia visual, espaçamento, contraste de cores e leitura no celular. |
+| **UX/UI Design** | *[Gabriel Silva]* | Hierarquia visual, espaçamento, contraste de cores e leitura no celular. |
 | **Conteúdo** | *[Caue Solino]* | Clareza dos textos, títulos objetivos, ortografia e revisão das informações. |
 | **SEO** | *[João Gabriel]* | Revisão de `<title>`, `meta description`, atributo `alt` e `sitemap.xml`. |
-| **Administração / Deploy** | *[João Gabriel]* | Gestão do Git/GitHub, revisão dos commits, `README.md` e teste no GitHub Pages. |
+| **Administração / Deploy** | *[Gabrio]* | Gestão do Git/GitHub, revisão dos commits, `README.md` e teste no GitHub Pages. |
