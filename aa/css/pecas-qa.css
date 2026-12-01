@@ -1,0 +1,706 @@
+/* ==========================================================================
+   Viva Sua Profissão — Identidade Visual Etapa 1 (Analista de Testes / QA)
+   Paleta oficial:
+     - Cor principal: #123B5D (Azul tecnológico)
+     - Cor de apoio:  #E9EEF2 (Cinza-claro)
+     - Cor do CTA:    #20C997 (Verde)
+   Tipografia:
+     - Títulos:       Montserrat
+     - Texto corrido: Roboto
+   ========================================================================== */
+
+:root {
+    --qa-primary: #123B5D;
+    --qa-primary-dark: #0B2740;
+    --qa-primary-light: #1B4F7A;
+    --qa-support: #E9EEF2;
+    --qa-support-soft: #F5F7FA;
+    --qa-cta: #20C997;
+    --qa-cta-hover: #1AB386;
+    --qa-white: #FFFFFF;
+    --qa-text: #1E293B;
+    --qa-text-muted: #475569;
+    --qa-border: #D4DEE7;
+
+    --font-heading: "Montserrat", system-ui, -apple-system, sans-serif;
+    --font-body: "Roboto", system-ui, -apple-system, sans-serif;
+
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+    --radius-pill: 999px;
+
+    --shadow-sm: 0 2px 8px rgba(18, 59, 93, 0.08);
+    --shadow-md: 0 14px 32px rgba(18, 59, 93, 0.14);
+    --transition: 0.2s ease;
+    --container-max: 1080px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-body);
+    color: var(--qa-text);
+    background-color: var(--qa-white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    margin-top: 0;
+    line-height: 1.2;
+}
+
+img, svg {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0 1.25rem;
+}
+
+/* Link de acessibilidade */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--qa-cta);
+    color: var(--qa-primary-dark);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    padding: 0.75rem 1rem;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+    border-radius: var(--radius-sm);
+}
+
+/* Botões CTA padronizados */
+.btn-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--qa-cta);
+    color: var(--qa-primary-dark);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 0.9rem 1.65rem;
+    border-radius: var(--radius-sm);
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: background-color var(--transition), transform var(--transition), box-shadow var(--transition);
+    box-shadow: 0 6px 18px rgba(32, 201, 151, 0.28);
+}
+
+.btn-cta:hover,
+.btn-cta:focus-visible {
+    background-color: var(--qa-cta-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(32, 201, 151, 0.36);
+    outline: none;
+}
+
+.btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: transparent;
+    color: var(--qa-white);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.85rem 1.5rem;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid rgba(233, 238, 242, 0.45);
+    transition: background-color var(--transition), border-color var(--transition);
+}
+
+.btn-outline:hover,
+.btn-outline:focus-visible {
+    background-color: rgba(233, 238, 242, 0.12);
+    border-color: var(--qa-support);
+    outline: none;
+}
+
+.badge-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: var(--radius-pill);
+    background-color: rgba(32, 201, 151, 0.16);
+    color: var(--qa-cta);
+    border: 1px solid rgba(32, 201, 151, 0.35);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.badge-tag--light {
+    background-color: var(--qa-support);
+    color: var(--qa-primary);
+    border-color: var(--qa-border);
+}
+
+/* ==========================================================================
+   ETAPA 2.1 — BANNER DIGITAL (banner.html)
+   ========================================================================== */
+
+.banner-stage {
+    min-height: 100vh;
+    background-color: var(--qa-support);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.25rem;
+    gap: 1.5rem;
+}
+
+.stage-meta {
+    width: 100%;
+    max-width: 1040px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    color: var(--qa-primary);
+    font-size: 0.9rem;
+}
+
+.stage-meta strong {
+    font-family: var(--font-heading);
+}
+
+.stage-links {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.stage-chip {
+    padding: 0.45rem 0.9rem;
+    border-radius: var(--radius-pill);
+    background: var(--qa-white);
+    border: 1px solid var(--qa-border);
+    color: var(--qa-primary);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.82rem;
+    transition: background-color var(--transition), border-color var(--transition);
+}
+
+.stage-chip:hover {
+    background-color: var(--qa-primary);
+    color: var(--qa-white);
+    border-color: var(--qa-primary);
+}
+
+/* Peça Publicitária (Banner 16:9 / 1200x628 responsivo) */
+.ad-banner {
+    position: relative;
+    width: 100%;
+    max-width: 1040px;
+    background: linear-gradient(135deg, var(--qa-primary) 0%, var(--qa-primary-dark) 100%);
+    color: var(--qa-white);
+    border-radius: var(--radius-lg);
+    padding: 2.25rem 1.75rem;
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Grade tecnológica sutil de fundo */
+.ad-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(rgba(32, 201, 151, 0.14) 1px, transparent 1px),
+        linear-gradient(to right, rgba(233, 238, 242, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(233, 238, 242, 0.04) 1px, transparent 1px);
+    background-size: 28px 28px, 56px 56px, 56px 56px;
+    pointer-events: none;
+}
+
+.ad-banner__content {
+    position: relative;
+    z-index: 1;
+}
+
+.ad-banner__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--qa-support);
+    letter-spacing: 0.03em;
+}
+
+.ad-banner__title {
+    font-size: clamp(1.65rem, 3.4vw, 2.55rem);
+    font-weight: 800;
+    color: var(--qa-white);
+    margin-bottom: 0.9rem;
+}
+
+.ad-banner__title span {
+    color: var(--qa-cta);
+}
+
+.ad-banner__subtitle {
+    font-size: clamp(0.98rem, 1.4vw, 1.12rem);
+    color: var(--qa-support);
+    margin: 0 0 1.5rem 0;
+    max-width: 52ch;
+}
+
+.ad-banner__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+}
+
+.ad-banner__note {
+    font-size: 0.85rem;
+    color: rgba(233, 238, 242, 0.85);
+}
+
+.ad-banner__visual {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+}
+
+@media (min-width: 820px) {
+    .ad-banner {
+        grid-template-columns: 1.15fr 0.85fr;
+        padding: 3.25rem 3.25rem;
+        min-height: 460px;
+    }
+}
+
+/* ==========================================================================
+   ETAPA 2.2 — LANDING PAGE (landing.html)
+   Foco único, menu enxuto e conversão direta
+   ========================================================================== */
+
+/* Bloco 1: Cabeçalho / Menu Enxuto */
+.lp-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: rgba(18, 59, 93, 0.97);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(233, 238, 242, 0.14);
+}
+
+.lp-header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.9rem 0;
+}
+
+.lp-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    color: var(--qa-white);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.lp-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.lp-nav a.lp-nav__link {
+    display: none;
+    color: var(--qa-support);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color var(--transition);
+}
+
+.lp-nav a.lp-nav__link:hover {
+    color: var(--qa-cta);
+}
+
+.lp-nav .btn-cta {
+    padding: 0.6rem 1.1rem;
+    font-size: 0.85rem;
+}
+
+@media (min-width: 720px) {
+    .lp-nav a.lp-nav__link {
+        display: inline-block;
+    }
+}
+
+/* Bloco 2: Hero (Dobra Principal) */
+.lp-hero {
+    background: linear-gradient(145deg, var(--qa-primary) 0%, var(--qa-primary-dark) 100%);
+    color: var(--qa-white);
+    padding: 3.5rem 0 4rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.lp-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(32, 201, 151, 0.12) 1px, transparent 1px);
+    background-size: 26px 26px;
+    pointer-events: none;
+}
+
+.lp-hero__grid {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.lp-hero__title {
+    font-size: clamp(1.9rem, 4vw, 2.85rem);
+    font-weight: 800;
+    margin: 1rem 0 1.1rem;
+    color: var(--qa-white);
+}
+
+.lp-hero__title span {
+    color: var(--qa-cta);
+}
+
+.lp-hero__lead {
+    font-size: 1.08rem;
+    color: var(--qa-support);
+    margin: 0 0 1.75rem;
+    max-width: 56ch;
+}
+
+.lp-hero__cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    align-items: center;
+}
+
+.lp-hero__highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin: 1.75rem 0 0;
+    padding: 0;
+    list-style: none;
+    color: var(--qa-support);
+    font-size: 0.88rem;
+}
+
+.lp-hero__highlights li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+@media (min-width: 860px) {
+    .lp-hero {
+        padding: 4.5rem 0 5rem;
+    }
+
+    .lp-hero__grid {
+        grid-template-columns: 1.1fr 0.9fr;
+    }
+}
+
+/* Bloco 3: Benefícios e Multimídia */
+.lp-benefits {
+    background-color: var(--qa-support-soft);
+    padding: 4.25rem 0;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 2.75rem;
+}
+
+.section-heading h2 {
+    font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+    font-weight: 800;
+    color: var(--qa-primary);
+    margin: 0.75rem 0 0.75rem;
+}
+
+.section-heading p {
+    margin: 0;
+    color: var(--qa-text-muted);
+    font-size: 1.02rem;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    margin-bottom: 3rem;
+}
+
+.benefit-card {
+    background-color: var(--qa-white);
+    border: 1px solid var(--qa-border);
+    border-top: 4px solid var(--qa-cta);
+    border-radius: var(--radius-md);
+    padding: 1.65rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.benefit-card__icon {
+    width: 46px;
+    height: 46px;
+    border-radius: var(--radius-sm);
+    background-color: var(--qa-support);
+    color: var(--qa-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.benefit-card h3 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: var(--qa-primary);
+    margin-bottom: 0.55rem;
+}
+
+.benefit-card p {
+    margin: 0;
+    color: var(--qa-text-muted);
+    font-size: 0.95rem;
+}
+
+@media (min-width: 780px) {
+    .benefits-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Quadro explicativo multimídia (Fluxo + Checklist Visual) */
+.multimedia-showcase {
+    background-color: var(--qa-white);
+    border: 1px solid var(--qa-border);
+    border-radius: var(--radius-lg);
+    padding: 2rem 1.5rem;
+    box-shadow: var(--shadow-sm);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.multimedia-showcase__text h3 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--qa-primary);
+    margin-bottom: 0.75rem;
+}
+
+.multimedia-showcase__text p {
+    color: var(--qa-text-muted);
+    margin: 0 0 1.25rem;
+}
+
+.qa-steps {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 0.85rem;
+}
+
+.qa-steps li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    background-color: var(--qa-support);
+    padding: 0.85rem 1rem;
+    border-radius: var(--radius-sm);
+}
+
+.qa-steps__num {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: var(--qa-primary);
+    color: var(--qa-cta);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qa-steps strong {
+    display: block;
+    font-family: var(--font-heading);
+    color: var(--qa-primary);
+    font-size: 0.95rem;
+}
+
+.qa-steps span {
+    font-size: 0.88rem;
+    color: var(--qa-text-muted);
+}
+
+@media (min-width: 840px) {
+    .multimedia-showcase {
+        grid-template-columns: 1fr 1fr;
+        padding: 2.5rem;
+    }
+}
+
+/* Bloco 4: Chamada Final (Conversão) */
+.lp-conversion {
+    background-color: var(--qa-white);
+    padding: 4.25rem 0;
+}
+
+.conversion-box {
+    background: linear-gradient(135deg, var(--qa-primary) 0%, var(--qa-primary-dark) 100%);
+    color: var(--qa-white);
+    border-radius: var(--radius-lg);
+    padding: 2.5rem 1.75rem;
+    box-shadow: var(--shadow-md);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.conversion-box h2 {
+    font-size: clamp(1.5rem, 2.8vw, 2rem);
+    font-weight: 800;
+    margin: 0.75rem 0 0.85rem;
+}
+
+.conversion-box p {
+    color: var(--qa-support);
+    margin: 0 0 1.4rem;
+    max-width: 54ch;
+}
+
+.conversion-checklist {
+    background-color: rgba(233, 238, 242, 0.08);
+    border: 1px solid rgba(233, 238, 242, 0.18);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+}
+
+.conversion-checklist h3 {
+    font-size: 1rem;
+    color: var(--qa-cta);
+    margin-bottom: 0.85rem;
+}
+
+.conversion-checklist ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 0.6rem;
+    font-size: 0.92rem;
+    color: var(--qa-support);
+}
+
+.conversion-checklist li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.conversion-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    align-items: center;
+}
+
+@media (min-width: 820px) {
+    .conversion-box {
+        grid-template-columns: 1.2fr 0.8fr;
+        padding: 3.25rem;
+    }
+}
+
+/* Rodapé minimalista da Landing Page */
+.lp-footer {
+    background-color: var(--qa-support);
+    color: var(--qa-primary);
+    padding: 1.5rem 0;
+    border-top: 1px solid var(--qa-border);
+    font-size: 0.88rem;
+}
+
+.lp-footer__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.lp-footer a {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
